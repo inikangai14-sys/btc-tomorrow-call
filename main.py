@@ -21,11 +21,11 @@ the $51,570 wall, or the program refuses to write.
 
 import os
 
-# The call (157 chars, one sentence, no trailing newline).
+# The call (156 chars, one sentence, no trailing newline).
 TEXT = (
     "Bitcoin closes tomorrow at $51,240 as a soft core CPI print of 0.2% "
-    "keeps it trading above fifty thousand and turns it into a launchpad "
-    "for the $51,570 wall."
+    "sends fifty thousand from battleground to launchpad for the $51,570 "
+    "realized-price wall."
 )
 
 CLOSE = 51240        # exact BTC/USD close call for 11 Dec 2026

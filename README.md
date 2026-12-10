@@ -17,11 +17,11 @@ python3 main.py
 ```
 
 Writes the call to `/output/entry.txt` (or `$MAKEFUN_OUTPUT_DIR/entry.txt`),
-157 characters, no trailing newline. Standard library only; no network.
+156 characters, no trailing newline. Standard library only; no network.
 A built-in guard refuses to write unless the called close sits above
 $50,000 and below the $51,570 wall, so the price and the narrative always
 agree.
 
 ## Entry
 
-> Bitcoin closes tomorrow at $51,240 as a soft core CPI print of 0.2% keeps it trading above fifty thousand and turns it into a launchpad for the $51,570 wall.
+> Bitcoin closes tomorrow at $51,240 as a soft core CPI print of 0.2% sends fifty thousand from battleground to launchpad for the $51,570 realized-price wall.
